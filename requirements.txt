@@ -1,0 +1,4 @@
+# Core CapFlow / C-DIT runtime (src/cdit & src/cdit_v2) uses Python standard library only.
+# Plotting and numerical analysis dependencies for runners:
+numpy>=1.24.0
+matplotlib>=3.7.0

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use CapFlow in your research, please cite it as below."
+title: "CapFlow: Capability-Driven Information Flow Control for Instruction-Data Disentanglement and Multi-Agent Contagion Defense"
+authors:
+  - family-names: "K."
+    given-names: "Charan"
+    alias: "CharanK-glitch"
+repository-code: "https://github.com/CharanK-glitch/CapFlow"
+license: "MIT"
+year: 2026
+keywords:
+  - llm-security
+  - information-flow-control
+  - prompt-injection
+  - capability-based-security
+  - multi-agent-systems
+  - mcp-security

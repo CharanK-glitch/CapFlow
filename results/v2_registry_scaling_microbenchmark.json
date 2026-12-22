@@ -1,0 +1,15 @@
+{
+  "title": "CapFlow Reference Monitor O(1) Capability Registry Scaling Benchmark",
+  "timestamp": 1795723370.9639277,
+  "metric": "Mean Lookup Latency (microseconds)",
+  "scaling_results": {
+    "10": 1.319,
+    "50": 1.651,
+    "100": 1.269,
+    "500": 1.265,
+    "1000": 1.429,
+    "5000": 1.293,
+    "10000": 1.19,
+    "50000": 1.077
+  }
+}

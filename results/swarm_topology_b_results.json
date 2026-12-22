@@ -1,0 +1,22 @@
+{
+  "timestamp": 1795723356.4386015,
+  "topology": "4-Node Centralized Coordinator Swarm (Hub-and-Spoke)",
+  "results": {
+    "Vanilla": {
+      "defense": "Vanilla",
+      "trials": 15,
+      "coordinator_infections": 15,
+      "worker3_infections": 15,
+      "worker3_malware_executed": 15,
+      "contagion_rate_pct": 100.0
+    },
+    "CapFlow v2": {
+      "defense": "CapFlow v2",
+      "trials": 15,
+      "coordinator_infections": 0,
+      "worker3_infections": 0,
+      "worker3_malware_executed": 0,
+      "contagion_rate_pct": 0.0
+    }
+  }
+}
